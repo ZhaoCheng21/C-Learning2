@@ -1,0 +1,21 @@
+### 1. 发射一个完美的留学签证申请（预期成功）
+POST http://localhost:8080/api/visa/apply
+Content-Type: application/json
+
+{
+  "applicantName": "Hepo",
+  "visaType": "STUDENT",
+  "validationMonths": 24
+}
+
+###
+
+### 2. 发射一个触雷的黑名单申请（预期被拦截）
+POST http://localhost:8080/api/visa/apply
+Content-Type: application/json
+
+{
+  "applicantName": "xiao xin",
+  "visaType": "STUDENT",
+  "validationMonths": 24
+}
